@@ -1,13 +1,10 @@
 const express = require('express')
 const router =  express.Router();
 
+const offerController = require('../controllers/offer.controller')
 
-router.post('/offer',(req,res)=>{
 
-})
+router.post('/',offerController.createOffer)
 
-router.post('/leads/upload',(req,res)=>{
-
-})
 
 module.exports = router

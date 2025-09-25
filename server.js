@@ -17,12 +17,13 @@ db.once('open',()=>{
 })
 
 
+app.use(express.json())
 //using router with base path
 const offerRoutes = require('./routes/offer.routes')
-app.use('/offer/',offerRoutes);
+app.use('/offer',offerRoutes);
 
 const leadsRoutes = require('./routes/leads.routes')
-app.use('/leads/',leadsRoutes)
+app.use('/leads',leadsRoutes)
 
 
 app.get('/',(req,res)=>{

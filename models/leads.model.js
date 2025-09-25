@@ -1,6 +1,6 @@
 const mongoose =  require('mongoose');
 
-const leadSchema = mongoose.model({
+const leadSchema = new mongoose.Schema({
     name:String,
     role:String,
     company:String,
@@ -15,5 +15,6 @@ const leadSchema = mongoose.model({
         ref:"Offer"
     }
 
-})
+},{ timestamps:true,versionkey:false})
+
 module.exports= mongoose.model("Lead",leadSchema);

@@ -15,5 +15,5 @@ const offerSchema = new mongoose.Schema({
         require:true
     }
     
-})
+},{timestamps:true,versionKey:false})
 module.exports= mongoose.model('Offer',offerSchema);
